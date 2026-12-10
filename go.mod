@@ -1,6 +1,6 @@
 module advanced-purge
 
-go 1.23
+go 1.27.0
 
 require (
 	github.com/disgoorg/disgo v0.18.16
