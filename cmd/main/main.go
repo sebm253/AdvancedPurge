@@ -16,7 +16,7 @@ import (
 )
 
 func main() {
-	logger := tint.NewHandler(os.Stdout, &tint.Options{
+	logger := tint.NewTextHandler(os.Stderr, &tint.Options{
 		Level: slog.LevelInfo,
 	})
 	slog.SetDefault(slog.New(logger))
